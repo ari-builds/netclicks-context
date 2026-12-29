@@ -20,7 +20,7 @@
 
 ## 3. Who we sell to (ICPs)
 
-- Location: Massachusetts. Local focus: Westford, Tyngsborough, Chelmsford, Littleton, Groton, Acton, Carlisle, Bedford, Billerica, Lowell, Dracut, Dunstable, Pepperell, Townsend, plus Nashua NH.
+- Location: Massachusetts. Local focus: Greater Lowell and the Merrimack Valley, plus Nashua NH.
 - Size: 1-10 employees.
 - Fit trades: local service businesses like plumbers, electricians, contractors, roofing, landscaping, home services.
 - Hard no-list (paying clients): pressure washers, auto detailers, barbershops, salons, nail techs, restaurants. Give-back exceptions only.
@@ -28,7 +28,7 @@
 - Job-value tiers: $1K-$5K jobs need at least 10-15 jobs/month; $5K-$15K jobs are case by case with a 5-10/month minimum; $15K+ jobs are high-ticket and can qualify with fewer.
 - Best fit: chamber of commerce members who value community partnerships and want a stronger local online presence on a small budget.
 - Site weakness signals: no schema, wrong H1 count, missing alt text, unrenamed photos, no Google Maps, one-page site, no breadcrumbs, no hours. Outdated-site score anchors: strscaffolding.co.uk and outreachroofing.com = 10 (best), chrismillerbrickpaving.com = 0 (worst). Worst site first.
-- Background only (2020-2024 median household income): Westford $187,198; Acton $158,230; Chelmsford $140,629; Billerica $148,200; Tyngsborough $129,348; Lowell $78,658; Nashua $96,326. These are community figures, not prospect budgets.
+- Background only (2020-2024 median household income): Acton $158,230; Chelmsford $140,629; Billerica $148,200; Tyngsborough $129,348; Lowell $78,658; Nashua $96,326. These are community figures, not prospect budgets.
 
 ## 4. Business partnerships (12 partner plans)
 
